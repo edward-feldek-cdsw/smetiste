@@ -1,0 +1,6 @@
+node_modules
+**/CVS/
+**/.#*
+build/**
+dist
+*.zip
